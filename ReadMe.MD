@@ -34,7 +34,7 @@
 ### Após alterar schema.prisma
 - npx prisma migrate dev --name nome_da_alteracao (exemplo: adicionar_tabela_users)
 
-### Banco inconsistente (⚠️ APAGA TUDO)
+### Banco inconsistente (⚠️ apaga tudo)
 - npx prisma migrate reset
 
 ### Apenas popular dados
